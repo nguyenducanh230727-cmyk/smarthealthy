@@ -1,0 +1,8 @@
+BEP CALO - HUONG DAN CHAY
+1. Giai nen file zip, mo terminal trong thu muc calo_app
+2. pip install -r requirements.txt
+3. python app.py
+4. Mo trinh duyet: http://127.0.0.1:5000
+
+- Chup anh mon an: vao tab "Chup anh", dan khoa API Anthropic (sk-ant-...) vao o "Khoa API Claude".
+- Anh that cho mon an: bo file .jpg vao thu muc static/foods/ (vi du pho-bo.jpg, com-trang.jpg).
